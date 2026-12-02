@@ -1,0 +1,4410 @@
+{
+  "audit": {
+    "passed": true,
+    "source_assets_seal_hashes": true,
+    "fresh_dataset_regenerated": true,
+    "teacher_train_validation_replayed": true,
+    "persistent_xor_replayed": true,
+    "paired_masks_initialization": true,
+    "final_scalar_reference_checks": 126976,
+    "unique_final_formulas": 31
+  },
+  "rows": [
+    {
+      "seed": 1,
+      "variant": "teacher",
+      "split": "train",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0003662109375,
+      "balanced_error": 0.0005019396464072334,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0009757457485363814,
+      "order_pair_both_correct": 0.9980485085029273,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.000732421875,
+          "balanced_error": 0.0015798101360820708
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.000732421875,
+          "balanced_error": 0.0009140767824497258
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.00048828125,
+          "balanced_error": 0.0005367686527106817
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0009765625,
+          "balanced_error": 0.0009848616000153886
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "teacher",
+      "split": "validation",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0003662109375,
+      "balanced_error": 0.0003888436087015583,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0010570824524312897,
+      "order_pair_both_correct": 0.9978858350951374,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0029296875,
+          "balanced_error": 0.0031107488696124662
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "teacher",
+      "split": "test",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0003662109375,
+      "balanced_error": 0.00042481085090015347,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0008116883116883117,
+      "order_pair_both_correct": 0.9983766233766234,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0009765625,
+          "balanced_error": 0.0012674271229404308
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.001953125,
+          "balanced_error": 0.0021310596842607967
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "teacher",
+      "split": "longer",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.06573486328125,
+      "balanced_error": 0.15756479499453754,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.1509330406147091,
+      "order_pair_both_correct": 0.7321624588364435,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0009765625,
+          "balanced_error": 0.0005681818181818182
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0048828125,
+          "balanced_error": 0.0054915184507673435
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.005859375,
+          "balanced_error": 0.5
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.001953125,
+          "balanced_error": 0.005397257097076837
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0009765625,
+          "balanced_error": 0.0005797101449275362
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.03173828125,
+          "balanced_error": 0.042584161648407455
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.03369140625,
+          "balanced_error": 0.2547260840891084
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.44580078125,
+          "balanced_error": 0.4511714467078308
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tntst",
+      "split": "train",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tntst",
+      "split": "validation",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tntst",
+      "split": "test",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tntst",
+      "split": "longer",
+      "teacher_disagreement": 0.06573486328125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn_persistent",
+      "split": "train",
+      "teacher_disagreement": 0.051300048828125,
+      "nodes": 90,
+      "error": 0.051116943359375,
+      "balanced_error": 0.05026014104710312,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.12196821856704768,
+      "order_pair_both_correct": 0.7596877613604683,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0205078125,
+          "balanced_error": 0.06017191977077364
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.186279296875,
+          "balanced_error": 0.15539714867617108
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.199951171875,
+          "balanced_error": 0.18436392674273733
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.002197265625,
+          "balanced_error": 0.0021481331871429396
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn_persistent",
+      "split": "validation",
+      "teacher_disagreement": 0.05322265625,
+      "nodes": 90,
+      "error": 0.0528564453125,
+      "balanced_error": 0.05132229828666403,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.12579281183932348,
+      "order_pair_both_correct": 0.7536997885835095,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.01953125,
+          "balanced_error": 0.054945054945054944
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.1845703125,
+          "balanced_error": 0.15144230769230768
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.2177734375,
+          "balanced_error": 0.20306742815033163
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0009765625,
+          "balanced_error": 0.0011235955056179776
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn_persistent",
+      "split": "test",
+      "teacher_disagreement": 0.05511474609375,
+      "nodes": 90,
+      "error": 0.05474853515625,
+      "balanced_error": 0.05273166334454167,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.13014069264069264,
+      "order_pair_both_correct": 0.7435064935064936,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.021484375,
+          "balanced_error": 0.06232294617563739
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.18994140625,
+          "balanced_error": 0.1544876886417792
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.22412109375,
+          "balanced_error": 0.2026222511154193
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.00244140625,
+          "balanced_error": 0.002420420823497486
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn_persistent",
+      "split": "longer",
+      "teacher_disagreement": 0.12371826171875,
+      "nodes": 90,
+      "error": 0.0660400390625,
+      "balanced_error": 0.09073136109045206,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.12678375411635565,
+      "order_pair_both_correct": 0.7464324917672887,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.01708984375,
+          "balanced_error": 0.05417956656346749
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.47314453125,
+          "balanced_error": 0.33833798882681565
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0380859375,
+          "balanced_error": 0.3333333333333333
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "direct_oracle_refit",
+      "split": "train",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "direct_oracle_refit",
+      "split": "validation",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "direct_oracle_refit",
+      "split": "test",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "variant": "direct_oracle_refit",
+      "split": "longer",
+      "teacher_disagreement": 0.06573486328125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "teacher",
+      "split": "train",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.00018310546875,
+      "balanced_error": 0.0003112346640143841,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0008363534987454698,
+      "order_pair_both_correct": 0.9983272930025091,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.00048828125,
+          "balanced_error": 0.0014326647564469914
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.00048828125,
+          "balanced_error": 0.0006093845216331506
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.00048828125,
+          "balanced_error": 0.0004478280340349306
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "teacher",
+      "split": "validation",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "teacher",
+      "split": "test",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0001220703125,
+      "balanced_error": 0.00011893303910293779,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.00048828125,
+          "balanced_error": 0.0003971405877680699
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.00048828125,
+          "balanced_error": 0.0005543237250554324
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "teacher",
+      "split": "longer",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.07879638671875,
+      "balanced_error": 0.07284905634450389,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.14681668496158068,
+      "order_pair_both_correct": 0.7354555433589463,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0029296875,
+          "balanced_error": 0.0014734774066797642
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.00048828125,
+          "balanced_error": 0.0015479876160990713
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0537109375,
+          "balanced_error": 0.04534571573677719
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.111328125,
+          "balanced_error": 0.07509505282679804
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.4619140625,
+          "balanced_error": 0.45933021716967704
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tntst",
+      "split": "train",
+      "teacher_disagreement": 0.00018310546875,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tntst",
+      "split": "validation",
+      "teacher_disagreement": 0.0,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tntst",
+      "split": "test",
+      "teacher_disagreement": 0.0001220703125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tntst",
+      "split": "longer",
+      "teacher_disagreement": 0.07879638671875,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn_persistent",
+      "split": "train",
+      "teacher_disagreement": 0.073822021484375,
+      "nodes": 95,
+      "error": 0.073822021484375,
+      "balanced_error": 0.07409745661748283,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.06899916364650126,
+      "order_pair_both_correct": 0.8882074156676889,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.05517578125,
+          "balanced_error": 0.03257422888440473
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.22802734375,
+          "balanced_error": 0.23303207468491238
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.085693359375,
+          "balanced_error": 0.05443548387096774
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0205078125,
+          "balanced_error": 0.06017191977077364
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.007568359375,
+          "balanced_error": 0.007829039716729281
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.192626953125,
+          "balanced_error": 0.20366163719487057
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0009765625,
+          "balanced_error": 0.001075268817204301
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn_persistent",
+      "split": "validation",
+      "teacher_disagreement": 0.0711669921875,
+      "nodes": 95,
+      "error": 0.0711669921875,
+      "balanced_error": 0.07074829835425295,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.06659619450317125,
+      "order_pair_both_correct": 0.8911205073995772,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0625,
+          "balanced_error": 0.037383177570093455
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.2236328125,
+          "balanced_error": 0.22816288101682947
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.078125,
+          "balanced_error": 0.04938271604938271
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.01953125,
+          "balanced_error": 0.054945054945054944
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0087890625,
+          "balanced_error": 0.010801282051282052
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.1748046875,
+          "balanced_error": 0.1833241218373864
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.001953125,
+          "balanced_error": 0.001987153363994489
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn_persistent",
+      "split": "test",
+      "teacher_disagreement": 0.072265625,
+      "nodes": 95,
+      "error": 0.0721435546875,
+      "balanced_error": 0.07245455294841885,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.07034632034632035,
+      "order_pair_both_correct": 0.8852813852813853,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.060546875,
+          "balanced_error": 0.035632183908045977
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.22705078125,
+          "balanced_error": 0.23415443219386067
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.08642578125,
+          "balanced_error": 0.055381727158948686
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.021484375,
+          "balanced_error": 0.06232294617563739
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.00390625,
+          "balanced_error": 0.003413697675846705
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.1748046875,
+          "balanced_error": 0.18546530301095493
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0029296875,
+          "balanced_error": 0.0032661334640564834
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn_persistent",
+      "split": "longer",
+      "teacher_disagreement": 0.1273193359375,
+      "nodes": 95,
+      "error": 0.05865478515625,
+      "balanced_error": 0.041001354811626194,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.013721185510428101,
+      "order_pair_both_correct": 0.9742041712403952,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0380859375,
+          "balanced_error": 0.030315385802129016
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.00537109375,
+          "balanced_error": 0.0027013752455795677
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.01708984375,
+          "balanced_error": 0.05417956656346749
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.40869140625,
+          "balanced_error": 0.2408145108818335
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "direct_oracle_refit",
+      "split": "train",
+      "teacher_disagreement": 0.00018310546875,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "direct_oracle_refit",
+      "split": "validation",
+      "teacher_disagreement": 0.0,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "direct_oracle_refit",
+      "split": "test",
+      "teacher_disagreement": 0.0001220703125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "variant": "direct_oracle_refit",
+      "split": "longer",
+      "teacher_disagreement": 0.07879638671875,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "teacher",
+      "split": "train",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.00030517578125,
+      "balanced_error": 0.0004878258624296437,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0012545302481182046,
+      "order_pair_both_correct": 0.9974909395037636,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.000732421875,
+          "balanced_error": 0.002148997134670487
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.000732421875,
+          "balanced_error": 0.0008130505094131913
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.000732421875,
+          "balanced_error": 0.0006717420510523958
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.000244140625,
+          "balanced_error": 0.00026881720430107527
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "teacher",
+      "split": "validation",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0001220703125,
+      "balanced_error": 0.00015625,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0005285412262156448,
+      "order_pair_both_correct": 0.9989429175475687,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0009765625,
+          "balanced_error": 0.00125
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "teacher",
+      "split": "test",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0003662109375,
+      "balanced_error": 0.0004160080948132773,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0013528138528138528,
+      "order_pair_both_correct": 0.9972943722943723,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.00146484375,
+          "balanced_error": 0.0019011406844106464
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.00146484375,
+          "balanced_error": 0.0014269240740955721
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "teacher",
+      "split": "longer",
+      "teacher_disagreement": 0.0,
+      "nodes": null,
+      "error": 0.0655517578125,
+      "balanced_error": 0.09754867579026665,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.15806805708013172,
+      "order_pair_both_correct": 0.7173435784851812,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.00244140625,
+          "balanced_error": 0.0014417531718569781
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.01416015625,
+          "balanced_error": 0.0703883495145631
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.00048828125,
+          "balanced_error": 0.0015479876160990713
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.05029296875,
+          "balanced_error": 0.0429015816585649
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0302734375,
+          "balanced_error": 0.22079698309630988
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.4267578125,
+          "balanced_error": 0.44331275126473924
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tntst",
+      "split": "train",
+      "teacher_disagreement": 0.00030517578125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tntst",
+      "split": "validation",
+      "teacher_disagreement": 0.0001220703125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tntst",
+      "split": "test",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tntst",
+      "split": "longer",
+      "teacher_disagreement": 0.0655517578125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn_persistent",
+      "split": "train",
+      "teacher_disagreement": 0.040283203125,
+      "nodes": 101,
+      "error": 0.03997802734375,
+      "balanced_error": 0.0435974454924971,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0239754669640368,
+      "order_pair_both_correct": 0.9540005575689992,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.001220703125,
+          "balanced_error": 0.0024675125737190127
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.08349609375,
+          "balanced_error": 0.07633928571428572
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.093994140625,
+          "balanced_error": 0.11470804501552406
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.05517578125,
+          "balanced_error": 0.06886045094454601
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.04296875,
+          "balanced_error": 0.03940886699507389
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.04296875,
+          "balanced_error": 0.04699540269682806
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn_persistent",
+      "split": "validation",
+      "teacher_disagreement": 0.0401611328125,
+      "nodes": 101,
+      "error": 0.0400390625,
+      "balanced_error": 0.04530758404589294,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.03224101479915433,
+      "order_pair_both_correct": 0.9386892177589852,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0009765625,
+          "balanced_error": 0.0034482758620689655
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.064453125,
+          "balanced_error": 0.06043956043956044
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.1103515625,
+          "balanced_error": 0.13385842186317246
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0625,
+          "balanced_error": 0.08
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.041015625,
+          "balanced_error": 0.03804347826086957
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.041015625,
+          "balanced_error": 0.04667093594147212
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn_persistent",
+      "split": "test",
+      "teacher_disagreement": 0.03948974609375,
+      "nodes": 101,
+      "error": 0.03912353515625,
+      "balanced_error": 0.043356708826104304,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.032467532467532464,
+      "order_pair_both_correct": 0.9393939393939394,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.00244140625,
+          "balanced_error": 0.002777429572655649
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.07275390625,
+          "balanced_error": 0.06923791821561338
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.09814453125,
+          "balanced_error": 0.11536430260639943
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.060546875,
+          "balanced_error": 0.07858048162230671
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.03955078125,
+          "balanced_error": 0.03534031413612566
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.03955078125,
+          "balanced_error": 0.04555322445573358
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn_persistent",
+      "split": "longer",
+      "teacher_disagreement": 0.09796142578125,
+      "nodes": 101,
+      "error": 0.03240966796875,
+      "balanced_error": 0.02405627279030091,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.013172338090010977,
+      "order_pair_both_correct": 0.9742041712403952,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.13427734375,
+          "balanced_error": 0.0746471226927253
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.123046875,
+          "balanced_error": 0.10827118948265806
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0009765625,
+          "balanced_error": 0.008547008547008548
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0009765625,
+          "balanced_error": 0.0009848616000153886
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "direct_oracle_refit",
+      "split": "train",
+      "teacher_disagreement": 0.00030517578125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 3587,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.153076171875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.16845703125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.787109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.453125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17041015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.599365234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.454833984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "direct_oracle_refit",
+      "split": "validation",
+      "teacher_disagreement": 0.0001220703125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 946,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.1640625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1416015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.791015625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.466796875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.177734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5654296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "direct_oracle_refit",
+      "split": "test",
+      "teacher_disagreement": 0.0003662109375,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1848,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.150390625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.14990234375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.7802734375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.17236328125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.61474609375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.4404296875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.56982421875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "variant": "direct_oracle_refit",
+      "split": "longer",
+      "teacher_disagreement": 0.0655517578125,
+      "nodes": 26,
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "order_changed_labels": 1822,
+      "order_pair_error": 0.0,
+      "order_pair_both_correct": 1.0,
+      "per_task": [
+        {
+          "task": "p_at_start",
+          "positive_rate": 0.140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "next_p",
+          "positive_rate": 0.1533203125,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "eventually_p",
+          "positive_rate": 0.994140625,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "always_not_r",
+          "positive_rate": 0.1005859375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_until_q",
+          "positive_rate": 0.15771484375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "not_r_until_q",
+          "positive_rate": 0.69921875,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "p_strictly_before_q",
+          "positive_rate": 0.94287109375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        },
+        {
+          "task": "every_p_has_q_now_or_later",
+          "positive_rate": 0.5458984375,
+          "error": 0.0,
+          "balanced_error": 0.0
+        }
+      ]
+    }
+  ],
+  "trajectories": [
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "train",
+      "neural_error": 0.00013585042138200144,
+      "combined_error": 0.00013585042138200144,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "validation",
+      "neural_error": 0.0003888436087015583,
+      "combined_error": 0.0003888436087015583,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "test",
+      "neural_error": 0.00043700733387356817,
+      "combined_error": 0.00043700733387356817,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "longer",
+      "neural_error": 0.16043032530009427,
+      "combined_error": 0.16043032530009427,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "train",
+      "neural_error": 0.00026464457027187987,
+      "combined_error": 0.00026464457027187987,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "validation",
+      "neural_error": 0.0003888436087015583,
+      "combined_error": 0.0003888436087015583,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "test",
+      "neural_error": 0.00045369030435229356,
+      "combined_error": 0.00045369030435229356,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "longer",
+      "neural_error": 0.15965812342195454,
+      "combined_error": 0.15965812342195454,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "train",
+      "neural_error": 0.020723348352525282,
+      "combined_error": 0.020723348352525282,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "validation",
+      "neural_error": 0.022150035315900766,
+      "combined_error": 0.022150035315900766,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "test",
+      "neural_error": 0.022280517828815675,
+      "combined_error": 0.022280517828815675,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "longer",
+      "neural_error": 0.17717856216301198,
+      "combined_error": 0.17717856216301198,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "train",
+      "neural_error": 0.22531579688061432,
+      "combined_error": 0.18568526560203724,
+      "nodes": 37,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "validation",
+      "neural_error": 0.23067099242314298,
+      "combined_error": 0.1862464538676184,
+      "nodes": 37,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "test",
+      "neural_error": 0.2282019660418328,
+      "combined_error": 0.18821658895804694,
+      "nodes": 37,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "longer",
+      "neural_error": 0.3129792317690434,
+      "combined_error": 0.2936837554010184,
+      "nodes": 37,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "train",
+      "neural_error": 0.5,
+      "combined_error": 0.05026014104710312,
+      "nodes": 90,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "validation",
+      "neural_error": 0.5,
+      "combined_error": 0.05132229828666403,
+      "nodes": 90,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "test",
+      "neural_error": 0.5,
+      "combined_error": 0.05273166334454167,
+      "nodes": 90,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "longer",
+      "neural_error": 0.5,
+      "combined_error": 0.09073136109045206,
+      "nodes": 90,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "train",
+      "neural_error": 0.00013585042138200144,
+      "combined_error": 0.00013585042138200144,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "validation",
+      "neural_error": 0.0003888436087015583,
+      "combined_error": 0.0003888436087015583,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "test",
+      "neural_error": 0.00043700733387356817,
+      "combined_error": 0.00043700733387356817,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "longer",
+      "neural_error": 0.16043032530009427,
+      "combined_error": 0.16043032530009427,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "train",
+      "neural_error": 0.00026464457027187987,
+      "combined_error": 0.00026464457027187987,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "validation",
+      "neural_error": 0.0003888436087015583,
+      "combined_error": 0.0003888436087015583,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "test",
+      "neural_error": 0.00045369030435229356,
+      "combined_error": 0.00045369030435229356,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "longer",
+      "neural_error": 0.15965812342195454,
+      "combined_error": 0.15965812342195454,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "train",
+      "neural_error": 0.020723348352525282,
+      "combined_error": 0.020723348352525282,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "validation",
+      "neural_error": 0.022150035315900766,
+      "combined_error": 0.022150035315900766,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "test",
+      "neural_error": 0.022280517828815675,
+      "combined_error": 0.022280517828815675,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "longer",
+      "neural_error": 0.17717856216301198,
+      "combined_error": 0.17717856216301198,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "train",
+      "neural_error": 0.22531579688061432,
+      "combined_error": 0.22531579688061432,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "validation",
+      "neural_error": 0.23067099242314298,
+      "combined_error": 0.23067099242314298,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "test",
+      "neural_error": 0.2282019660418328,
+      "combined_error": 0.2282019660418328,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "longer",
+      "neural_error": 0.3129792317690434,
+      "combined_error": 0.3129792317690434,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "train",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "validation",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "test",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 1,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "longer",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "train",
+      "neural_error": 0.00014045804422294715,
+      "combined_error": 0.00014045804422294715,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "validation",
+      "neural_error": 0.0,
+      "combined_error": 0.0,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "test",
+      "neural_error": 0.00011893303910293779,
+      "combined_error": 0.00011893303910293779,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "longer",
+      "neural_error": 0.0737462767425849,
+      "combined_error": 0.0737462767425849,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "train",
+      "neural_error": 0.00014045804422294715,
+      "combined_error": 0.00014045804422294715,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "validation",
+      "neural_error": 0.0,
+      "combined_error": 0.0,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "test",
+      "neural_error": 0.00011893303910293779,
+      "combined_error": 0.00011893303910293779,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "longer",
+      "neural_error": 0.07371569727050321,
+      "combined_error": 0.07371569727050321,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "train",
+      "neural_error": 0.00120196531430188,
+      "combined_error": 0.00120196531430188,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "validation",
+      "neural_error": 0.0013385195750001094,
+      "combined_error": 0.0013385195750001094,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "test",
+      "neural_error": 0.0013262725060291492,
+      "combined_error": 0.0013262725060291492,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "longer",
+      "neural_error": 0.08926972049976736,
+      "combined_error": 0.08926972049976736,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "train",
+      "neural_error": 0.26674995488529774,
+      "combined_error": 0.21849964694394136,
+      "nodes": 43,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "validation",
+      "neural_error": 0.26112414935243905,
+      "combined_error": 0.2078151897499751,
+      "nodes": 43,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "test",
+      "neural_error": 0.2676007751450111,
+      "combined_error": 0.2153568484481639,
+      "nodes": 43,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "longer",
+      "neural_error": 0.30005954071923374,
+      "combined_error": 0.2851805060097093,
+      "nodes": 43,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "train",
+      "neural_error": 0.5,
+      "combined_error": 0.07409745661748283,
+      "nodes": 95,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "validation",
+      "neural_error": 0.5,
+      "combined_error": 0.07074829835425295,
+      "nodes": 95,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "test",
+      "neural_error": 0.5,
+      "combined_error": 0.07245455294841885,
+      "nodes": 95,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "longer",
+      "neural_error": 0.5,
+      "combined_error": 0.041001354811626194,
+      "nodes": 95,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "train",
+      "neural_error": 0.00014045804422294715,
+      "combined_error": 0.00014045804422294715,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "validation",
+      "neural_error": 0.0,
+      "combined_error": 0.0,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "test",
+      "neural_error": 0.00011893303910293779,
+      "combined_error": 0.00011893303910293779,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "longer",
+      "neural_error": 0.0737462767425849,
+      "combined_error": 0.0737462767425849,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "train",
+      "neural_error": 0.00014045804422294715,
+      "combined_error": 0.00014045804422294715,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "validation",
+      "neural_error": 0.0,
+      "combined_error": 0.0,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "test",
+      "neural_error": 0.00011893303910293779,
+      "combined_error": 0.00011893303910293779,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "longer",
+      "neural_error": 0.07371569727050321,
+      "combined_error": 0.07371569727050321,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "train",
+      "neural_error": 0.00120196531430188,
+      "combined_error": 0.00120196531430188,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "validation",
+      "neural_error": 0.0013385195750001094,
+      "combined_error": 0.0013385195750001094,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "test",
+      "neural_error": 0.0013262725060291492,
+      "combined_error": 0.0013262725060291492,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "longer",
+      "neural_error": 0.08926972049976736,
+      "combined_error": 0.08926972049976736,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "train",
+      "neural_error": 0.26674995488529774,
+      "combined_error": 0.26674995488529774,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "validation",
+      "neural_error": 0.26112414935243905,
+      "combined_error": 0.26112414935243905,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "test",
+      "neural_error": 0.2676007751450111,
+      "combined_error": 0.2676007751450111,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "longer",
+      "neural_error": 0.30005954071923374,
+      "combined_error": 0.30005954071923374,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "train",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "validation",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "test",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 2,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "longer",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "train",
+      "neural_error": 0.00011499979575044205,
+      "combined_error": 0.00011499979575044205,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "validation",
+      "neural_error": 0.00015625,
+      "combined_error": 0.00015625,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "test",
+      "neural_error": 0.0003023273295727322,
+      "combined_error": 0.0003023273295727322,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 0,
+      "alive": 64,
+      "split": "longer",
+      "neural_error": 0.09909019907340379,
+      "combined_error": 0.09909019907340379,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "train",
+      "neural_error": 0.0002216931167364471,
+      "combined_error": 0.0002216931167364471,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "validation",
+      "neural_error": 0.00015625,
+      "combined_error": 0.00015625,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "test",
+      "neural_error": 0.00025757970444572346,
+      "combined_error": 0.00025757970444572346,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 1,
+      "alive": 32,
+      "split": "longer",
+      "neural_error": 0.09734712059976869,
+      "combined_error": 0.09734712059976869,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "train",
+      "neural_error": 0.02196074263424275,
+      "combined_error": 0.02070290286879432,
+      "nodes": 17,
+      "nonfalse_corrections": 3
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "validation",
+      "neural_error": 0.02380272764245437,
+      "combined_error": 0.022149844021179945,
+      "nodes": 17,
+      "nonfalse_corrections": 3
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "test",
+      "neural_error": 0.022741878697443402,
+      "combined_error": 0.020976678886504337,
+      "nodes": 17,
+      "nonfalse_corrections": 3
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 2,
+      "alive": 8,
+      "split": "longer",
+      "neural_error": 0.14142089362477173,
+      "combined_error": 0.14670435404086513,
+      "nodes": 17,
+      "nonfalse_corrections": 3
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "train",
+      "neural_error": 0.24659292628989093,
+      "combined_error": 0.20135494748491578,
+      "nodes": 51,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "validation",
+      "neural_error": 0.2535629672837564,
+      "combined_error": 0.20248217773516283,
+      "nodes": 51,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "test",
+      "neural_error": 0.25129176142259646,
+      "combined_error": 0.205422619691782,
+      "nodes": 51,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 3,
+      "alive": 2,
+      "split": "longer",
+      "neural_error": 0.3048339891872128,
+      "combined_error": 0.2820952668956006,
+      "nodes": 51,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "train",
+      "neural_error": 0.5,
+      "combined_error": 0.0435974454924971,
+      "nodes": 101,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "validation",
+      "neural_error": 0.5,
+      "combined_error": 0.04530758404589294,
+      "nodes": 101,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "test",
+      "neural_error": 0.5,
+      "combined_error": 0.043356708826104304,
+      "nodes": 101,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "tcolearn",
+      "stage": 4,
+      "alive": 0,
+      "split": "longer",
+      "neural_error": 0.5,
+      "combined_error": 0.02405627279030091,
+      "nodes": 101,
+      "nonfalse_corrections": 8
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "train",
+      "neural_error": 0.00011499979575044205,
+      "combined_error": 0.00011499979575044205,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "validation",
+      "neural_error": 0.00015625,
+      "combined_error": 0.00015625,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "test",
+      "neural_error": 0.0003023273295727322,
+      "combined_error": 0.0003023273295727322,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 0,
+      "alive": 64,
+      "split": "longer",
+      "neural_error": 0.09909019907340379,
+      "combined_error": 0.09909019907340379,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "train",
+      "neural_error": 0.0002216931167364471,
+      "combined_error": 0.0002216931167364471,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "validation",
+      "neural_error": 0.00015625,
+      "combined_error": 0.00015625,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "test",
+      "neural_error": 0.00025757970444572346,
+      "combined_error": 0.00025757970444572346,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 1,
+      "alive": 32,
+      "split": "longer",
+      "neural_error": 0.09734712059976869,
+      "combined_error": 0.09734712059976869,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "train",
+      "neural_error": 0.02196074263424275,
+      "combined_error": 0.02196074263424275,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "validation",
+      "neural_error": 0.02380272764245437,
+      "combined_error": 0.02380272764245437,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "test",
+      "neural_error": 0.022741878697443402,
+      "combined_error": 0.022741878697443402,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 2,
+      "alive": 8,
+      "split": "longer",
+      "neural_error": 0.14142089362477173,
+      "combined_error": 0.14142089362477173,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "train",
+      "neural_error": 0.2465090229133266,
+      "combined_error": 0.2465090229133266,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "validation",
+      "neural_error": 0.25327747806869955,
+      "combined_error": 0.25327747806869955,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "test",
+      "neural_error": 0.25083431069618567,
+      "combined_error": 0.25083431069618567,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 3,
+      "alive": 2,
+      "split": "longer",
+      "neural_error": 0.29881943896741386,
+      "combined_error": 0.29881943896741386,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "train",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "validation",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "test",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    },
+    {
+      "seed": 3,
+      "variant": "masked_no_logic",
+      "stage": 4,
+      "alive": 0,
+      "split": "longer",
+      "neural_error": 0.5,
+      "combined_error": 0.5,
+      "nodes": 8,
+      "nonfalse_corrections": 0
+    }
+  ],
+  "means": {
+    "teacher__train": {
+      "error": 0.0002848307291666667,
+      "balanced_error": 0.0004336667242837537,
+      "teacher_disagreement": 0.0,
+      "order_pair_error": 0.0010222098318000185
+    },
+    "teacher__validation": {
+      "error": 0.00016276041666666666,
+      "balanced_error": 0.0001816978695671861,
+      "teacher_disagreement": 0.0,
+      "order_pair_error": 0.0005285412262156448
+    },
+    "teacher__test": {
+      "error": 0.0002848307291666667,
+      "balanced_error": 0.00031991732827212283,
+      "teacher_disagreement": 0.0,
+      "order_pair_error": 0.0007215007215007215
+    },
+    "teacher__longer": {
+      "error": 0.07002766927083333,
+      "balanced_error": 0.10932084237643602,
+      "teacher_disagreement": 0.0,
+      "order_pair_error": 0.15193926088547383
+    },
+    "tntst__train": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.0002848307291666667,
+      "order_pair_error": 0.0
+    },
+    "tntst__validation": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.00016276041666666666,
+      "order_pair_error": 0.0
+    },
+    "tntst__test": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.0002848307291666667,
+      "order_pair_error": 0.0
+    },
+    "tntst__longer": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.07002766927083333,
+      "order_pair_error": 0.0
+    },
+    "tcolearn_persistent__train": {
+      "error": 0.054972330729166664,
+      "balanced_error": 0.055985014385694344,
+      "teacher_disagreement": 0.055135091145833336,
+      "order_pair_error": 0.07164761639252858
+    },
+    "tcolearn_persistent__validation": {
+      "error": 0.0546875,
+      "balanced_error": 0.05579272689560331,
+      "teacher_disagreement": 0.054850260416666664,
+      "order_pair_error": 0.07487667371388303
+    },
+    "tcolearn_persistent__test": {
+      "error": 0.055338541666666664,
+      "balanced_error": 0.056180975039688275,
+      "teacher_disagreement": 0.055623372395833336,
+      "order_pair_error": 0.07765151515151515
+    },
+    "tcolearn_persistent__longer": {
+      "error": 0.0523681640625,
+      "balanced_error": 0.051929662897459726,
+      "teacher_disagreement": 0.1163330078125,
+      "order_pair_error": 0.05122575923893158
+    },
+    "direct_oracle_refit__train": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.0002848307291666667,
+      "order_pair_error": 0.0
+    },
+    "direct_oracle_refit__validation": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.00016276041666666666,
+      "order_pair_error": 0.0
+    },
+    "direct_oracle_refit__test": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.0002848307291666667,
+      "order_pair_error": 0.0
+    },
+    "direct_oracle_refit__longer": {
+      "error": 0.0,
+      "balanced_error": 0.0,
+      "teacher_disagreement": 0.07002766927083333,
+      "order_pair_error": 0.0
+    }
+  }
+}

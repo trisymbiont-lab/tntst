@@ -1,0 +1,8 @@
+{
+  "seed_1_no_position/best.pt": "02a186b60df300fb662ddbf57bd065ed11133da50c1f89aac05ac501456ef12b",
+  "seed_1_transformer/best.pt": "09ee38d499d24671398bb1a3b652addfc3185d83b6e00fe8f305b825d3b51b78",
+  "seed_2_no_position/best.pt": "d8154db8b8b233af1c0803c279e46a2dd108b2b233853ffdf02c719942908d99",
+  "seed_2_transformer/best.pt": "8505781f29e149b790835269846917cb258101b1abbc348f4a9543dc6fcdd50c",
+  "seed_3_no_position/best.pt": "d18ec39a64b8434b4cc417e55cd472cff38eba3801724c3a4310428fb18f853a",
+  "seed_3_transformer/best.pt": "62187e7dbd5992591eda62450d85371cf0f372cb26b3bf27a64352ee5c1ee9a8"
+}

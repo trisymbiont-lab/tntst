@@ -1,0 +1,74 @@
+[
+  {
+    "step": 100,
+    "train_batch_loss": 0.16531211137771606,
+    "validation_balanced_error": 0.03398939971139246,
+    "validation_loss": 0.15007688105106354
+  },
+  {
+    "step": 200,
+    "train_batch_loss": 0.049342185258865356,
+    "validation_balanced_error": 0.00797097585401537,
+    "validation_loss": 0.04806150496006012
+  },
+  {
+    "step": 300,
+    "train_batch_loss": 0.02119433507323265,
+    "validation_balanced_error": 0.003118190771382051,
+    "validation_loss": 0.0227048359811306
+  },
+  {
+    "step": 400,
+    "train_batch_loss": 0.00878786202520132,
+    "validation_balanced_error": 0.001732139795157652,
+    "validation_loss": 0.012622250244021416
+  },
+  {
+    "step": 500,
+    "train_batch_loss": 0.009039979428052902,
+    "validation_balanced_error": 0.0010000540239431038,
+    "validation_loss": 0.008473065681755543
+  },
+  {
+    "step": 600,
+    "train_batch_loss": 0.00478828139603138,
+    "validation_balanced_error": 0.0008050181433199226,
+    "validation_loss": 0.007007991895079613
+  },
+  {
+    "step": 700,
+    "train_batch_loss": 0.0029348288662731647,
+    "validation_balanced_error": 0.0009551967886842771,
+    "validation_loss": 0.006092960014939308
+  },
+  {
+    "step": 800,
+    "train_batch_loss": 0.001906568999402225,
+    "validation_balanced_error": 0.0007932961504945522,
+    "validation_loss": 0.004595817066729069
+  },
+  {
+    "step": 900,
+    "train_batch_loss": 0.0016463266219943762,
+    "validation_balanced_error": 0.0008678784893967002,
+    "validation_loss": 0.0044860756024718285
+  },
+  {
+    "step": 1000,
+    "train_batch_loss": 0.001216468750499189,
+    "validation_balanced_error": 0.0007187138115924043,
+    "validation_loss": 0.003973458893597126
+  },
+  {
+    "step": 1100,
+    "train_batch_loss": 0.0009554922580718994,
+    "validation_balanced_error": 0.0005924785801282728,
+    "validation_loss": 0.003786667250096798
+  },
+  {
+    "step": 1200,
+    "train_batch_loss": 0.0008759631309658289,
+    "validation_balanced_error": 0.0006670609190304208,
+    "validation_loss": 0.00356748653575778
+  }
+]

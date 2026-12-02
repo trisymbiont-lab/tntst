@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "seed": 3,
+  "positional": false,
+  "initial_hash": "ea9285f30acfd2d63c68c9f1d6f0d4641509f3450255a37dfa6f8f4d2b85b081",
+  "selected_step": 900,
+  "validation_balanced_error": 0.17831709681216187,
+  "parameters": 67976,
+  "seconds": 8.752795200096443
+}

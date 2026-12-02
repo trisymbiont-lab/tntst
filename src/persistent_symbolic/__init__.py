@@ -1,0 +1,1 @@
+"""Bounded propositional research prototype."""

@@ -1,0 +1,199 @@
+{
+  "status": "Exploratory teacher pilot; no symbolic transfer yet",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "sample_seed": 20401004,
+  "probabilities": [
+    0.15,
+    0.15,
+    0.08,
+    0.5,
+    0.5
+  ],
+  "splits": {
+    "train": [
+      8192,
+      4,
+      16
+    ],
+    "validation": [
+      2048,
+      4,
+      16
+    ],
+    "test": [
+      2048,
+      4,
+      16
+    ],
+    "longer": [
+      2048,
+      24,
+      32
+    ]
+  },
+  "tasks": {
+    "p_at_start": [
+      "atom",
+      "p"
+    ],
+    "next_p": [
+      "X",
+      [
+        [
+          "atom",
+          "p"
+        ]
+      ]
+    ],
+    "eventually_p": [
+      "F",
+      [
+        [
+          "atom",
+          "p"
+        ]
+      ]
+    ],
+    "always_not_r": [
+      "G",
+      [
+        [
+          "not",
+          [
+            [
+              "atom",
+              "r"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "p_until_q": [
+      "U",
+      [
+        [
+          "atom",
+          "p"
+        ],
+        [
+          "atom",
+          "q"
+        ]
+      ]
+    ],
+    "not_r_until_q": [
+      "U",
+      [
+        [
+          "not",
+          [
+            [
+              "atom",
+              "r"
+            ]
+          ]
+        ],
+        [
+          "atom",
+          "q"
+        ]
+      ]
+    ],
+    "p_strictly_before_q": [
+      "F",
+      [
+        [
+          "and",
+          [
+            [
+              "atom",
+              "p"
+            ],
+            [
+              "X",
+              [
+                [
+                  "F",
+                  [
+                    [
+                      "atom",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "every_p_has_q_now_or_later": [
+      "G",
+      [
+        [
+          "implies",
+          [
+            [
+              "atom",
+              "p"
+            ],
+            [
+              "F",
+              [
+                [
+                  "atom",
+                  "q"
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "model": {
+    "width": 64,
+    "heads": 4,
+    "layers": 2,
+    "ff": 128
+  },
+  "arms": {
+    "transformer": true,
+    "no_position": false
+  },
+  "training": {
+    "steps": 1200,
+    "batch": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "validation_every": 100,
+    "gradient_clip": 1.0,
+    "dropout": 0.0
+  },
+  "loss": "BCEWithLogitsLoss; per-task positive weight = training negatives / positives",
+  "selection": "Minimum macro balanced validation error; ties validation weighted BCE, then earlier step. Fixed zero-logit decision threshold.",
+  "data": "Five Boolean event channels; p/q/r relevant, d/e nuisance. Independent Bernoulli steps, uniformly sampled lengths before rejection. Reject palindromes and repeated forward/reverse semantic trace keys across all splits. Pair partners never cross splits. Class prevalence is reported.",
+  "pairing": "Each even/odd row pair contains exactly the same observations in reverse order. Same parameter initialization and minibatch index schedule across arms within each seed.",
+  "boundary": "Training functions receive train/validation tensors only. Held-out scores computed only after all selected checkpoints and checkpoint hashes are sealed.",
+  "inference": "Bidirectional self-attention and masked mean pooling classify completed episodes. Offline teacher, not a causal online policy. Sinusoidal positions; no learned table length cutoff. Padding excluded as keys and from pooling.",
+  "primary": "Test macro balanced error and error restricted to pair/task labels changed by reversal. Longer-trace performance is a separately reported extrapolation probe, not used for selection.",
+  "scope": "Eight fixed supervised tasks; one synthetic sampling family, three parameter seeds. No hidden-predicate discovery, unseen-task generalization, symbolic extraction, robot policy or co-learning claim. No duration-rescaling or independent world test.",
+  "recovery": "Atomic latest model/optimizer/minibatch-RNG checkpoints every 100 steps; resume incomplete arms with unchanged source/protocol. No automatic test-based tuning.",
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "experiments/ltlf_teacher.py": "ed4d7165561dad90ea72be791ca2ff4f620950250b21170e6061747d50e7c223",
+    "experiments/run_ltlf_teacher.py": "b117df40ed07dc68883052c85726a3ecd2dadcd7b659447d65d7ee8f13b89878",
+    "experiments/LTLF_TEACHER.md": "089b33a0e810f11ee603361f89be41cda4da83202c2588afa447fb44a556e82a",
+    "src/persistent_symbolic/ltlf.py": "66c264bfb3bad2b35995c01dc061b0a2970d80b1ca666de8f13c0a6088ebcc5d",
+    "tests/test_ltlf.py": "21edce0769405ad9497c0b1b7af7cb71c4ca71554cb62d27d7d58ca3f754a4bc",
+    "tests/test_ltlf_teacher.py": "f58bedc097fd9d4b4f667face2eb5f6d57956e692951b2ff8e2d0dd5aed85135",
+    "research/ntst_colearn/LTLF_SPECIFICATION_V1.md": "580c8a98cb03a09727d0529d14ced7c0918126ccb4db8776774316542d3a3a68"
+  }
+}

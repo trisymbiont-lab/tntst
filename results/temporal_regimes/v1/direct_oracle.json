@@ -1,0 +1,172 @@
+{
+  "programs": [
+    [
+      "atom",
+      "p"
+    ],
+    [
+      "X",
+      [
+        [
+          "atom",
+          "p"
+        ]
+      ]
+    ],
+    [
+      "F",
+      [
+        [
+          "atom",
+          "p"
+        ]
+      ]
+    ],
+    [
+      "G",
+      [
+        [
+          "not",
+          [
+            [
+              "atom",
+              "r"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "U",
+      [
+        [
+          "atom",
+          "p"
+        ],
+        [
+          "atom",
+          "q"
+        ]
+      ]
+    ],
+    [
+      "U",
+      [
+        [
+          "not",
+          [
+            [
+              "atom",
+              "r"
+            ]
+          ]
+        ],
+        [
+          "atom",
+          "q"
+        ]
+      ]
+    ],
+    [
+      "F",
+      [
+        [
+          "and",
+          [
+            [
+              "F",
+              [
+                [
+                  "X",
+                  [
+                    [
+                      "atom",
+                      "q"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "atom",
+              "p"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "G",
+      [
+        [
+          "implies",
+          [
+            [
+              "atom",
+              "p"
+            ],
+            [
+              "F",
+              [
+                [
+                  "atom",
+                  "q"
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "search": [
+    {
+      "index": 2,
+      "train_error": -0.0,
+      "validation_error": -0.0,
+      "nodes": 1
+    },
+    {
+      "index": 23,
+      "train_error": 0.0,
+      "validation_error": -0.0,
+      "nodes": 2
+    },
+    {
+      "index": 9,
+      "train_error": 0.0,
+      "validation_error": -0.0,
+      "nodes": 2
+    },
+    {
+      "index": 84,
+      "train_error": 0.0,
+      "validation_error": -0.0,
+      "nodes": 3
+    },
+    {
+      "index": 102,
+      "train_error": -0.0,
+      "validation_error": 0.0,
+      "nodes": 3
+    },
+    {
+      "index": 1063,
+      "train_error": -0.0,
+      "validation_error": 0.0,
+      "nodes": 4
+    },
+    {
+      "index": 13520,
+      "train_error": -0.0,
+      "validation_error": 0.0,
+      "nodes": 6
+    },
+    {
+      "index": 4782,
+      "train_error": -0.0,
+      "validation_error": 0.0,
+      "nodes": 5
+    }
+  ]
+}

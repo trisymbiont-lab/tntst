@@ -1,0 +1,2998 @@
+[
+  {
+    "stage": 0,
+    "alive": 64,
+    "before": {
+      "train": {
+        "error": 9.1552734375e-05,
+        "balanced_error": 0.00014045804422294715,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.0004181767493727349,
+        "order_pair_both_correct": 0.9991636465012546,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.000244140625,
+            "balanced_error": 0.0007163323782234957
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.00048828125,
+            "balanced_error": 0.0004073319755600815
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0,
+        "balanced_error": 0.0,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.0,
+        "order_pair_both_correct": 1.0,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      }
+    },
+    "after": {
+      "train": {
+        "error": 9.1552734375e-05,
+        "balanced_error": 0.00014045804422294715,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.0004181767493727349,
+        "order_pair_both_correct": 0.9991636465012546,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.000244140625,
+            "balanced_error": 0.0007163323782234957
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.00048828125,
+            "balanced_error": 0.0004073319755600815
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0,
+        "balanced_error": 0.0,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.0,
+        "order_pair_both_correct": 1.0,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      }
+    },
+    "previous": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "corrections": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "programs": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "nonfalse_corrections": 0,
+    "nodes": 8,
+    "search": [
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "alive": 32,
+    "before": {
+      "train": {
+        "error": 9.1552734375e-05,
+        "balanced_error": 0.00014045804422294715,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.0004181767493727349,
+        "order_pair_both_correct": 0.9991636465012546,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.000244140625,
+            "balanced_error": 0.0007163323782234957
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.00048828125,
+            "balanced_error": 0.0004073319755600815
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0,
+        "balanced_error": 0.0,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.0,
+        "order_pair_both_correct": 1.0,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      }
+    },
+    "after": {
+      "train": {
+        "error": 9.1552734375e-05,
+        "balanced_error": 0.00014045804422294715,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.0004181767493727349,
+        "order_pair_both_correct": 0.9991636465012546,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.000244140625,
+            "balanced_error": 0.0007163323782234957
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.00048828125,
+            "balanced_error": 0.0004073319755600815
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0,
+        "balanced_error": 0.0,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.0,
+        "order_pair_both_correct": 1.0,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      }
+    },
+    "previous": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "corrections": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "programs": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "nonfalse_corrections": 0,
+    "nodes": 8,
+    "search": [
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "alive": 8,
+    "before": {
+      "train": {
+        "error": 0.001129150390625,
+        "balanced_error": 0.00120196531430188,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.0018120992472818512,
+        "order_pair_both_correct": 0.9963758015054363,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.00048828125,
+            "balanced_error": 0.0002935995302407516
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.0009765625,
+            "balanced_error": 0.0006203473945409429
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0009765625,
+            "balanced_error": 0.0008928571428571428
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.0009765625,
+            "balanced_error": 0.0022961425143055666
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.00537109375,
+            "balanced_error": 0.005288861915453172
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.000244140625,
+            "balanced_error": 0.0002239140170174653
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0015869140625,
+        "balanced_error": 0.0013385195750001094,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.0015856236786469344,
+        "order_pair_both_correct": 0.9968287526427061,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.001953125,
+            "balanced_error": 0.0011376564277588168
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.0009765625,
+            "balanced_error": 0.0006172839506172839
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.00390625,
+            "balanced_error": 0.003663003663003663
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.001953125,
+            "balanced_error": 0.0011876484560570072
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.00390625,
+            "balanced_error": 0.0041025641025641026
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      }
+    },
+    "after": {
+      "train": {
+        "error": 0.001129150390625,
+        "balanced_error": 0.00120196531430188,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.0018120992472818512,
+        "order_pair_both_correct": 0.9963758015054363,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.00048828125,
+            "balanced_error": 0.0002935995302407516
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.0009765625,
+            "balanced_error": 0.0006203473945409429
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0009765625,
+            "balanced_error": 0.0008928571428571428
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.0009765625,
+            "balanced_error": 0.0022961425143055666
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.00537109375,
+            "balanced_error": 0.005288861915453172
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.000244140625,
+            "balanced_error": 0.0002239140170174653
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0015869140625,
+        "balanced_error": 0.0013385195750001094,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.0015856236786469344,
+        "order_pair_both_correct": 0.9968287526427061,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.001953125,
+            "balanced_error": 0.0011376564277588168
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.0009765625,
+            "balanced_error": 0.0006172839506172839
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.00390625,
+            "balanced_error": 0.003663003663003663
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.001953125,
+            "balanced_error": 0.0011876484560570072
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.00390625,
+            "balanced_error": 0.0041025641025641026
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          }
+        ]
+      }
+    },
+    "previous": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "corrections": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "programs": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "nonfalse_corrections": 0,
+    "nodes": 8,
+    "search": [
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.001137656428,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.000617283951,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.000877192982,
+        "validation_error": 0.003663003663,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.003648204755,
+        "validation_error": 0.001187648456,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.003671419774,
+        "validation_error": 0.004102564103,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      },
+      {
+        "index": 5,
+        "train_error": 0.0,
+        "validation_error": 0.0,
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "alive": 2,
+    "before": {
+      "train": {
+        "error": 0.263427734375,
+        "balanced_error": 0.26674995488529774,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.22442152216336772,
+        "order_pair_both_correct": 0.5991078896013382,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.22021484375,
+            "balanced_error": 0.22277929420894935
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.460693359375,
+            "balanced_error": 0.4232041495400274
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.200439453125,
+            "balanced_error": 0.2708058255742482
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.257568359375,
+            "balanced_error": 0.25687346059113303
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.359130859375,
+            "balanced_error": 0.3502097981114797
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.19482421875,
+            "balanced_error": 0.19455078680105395
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.340087890625,
+            "balanced_error": 0.3379718269773242
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.074462890625,
+            "balanced_error": 0.0776044972781657
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.2611083984375,
+        "balanced_error": 0.26112414935243905,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.22410147991543342,
+        "order_pair_both_correct": 0.6078224101479915,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.2109375,
+            "balanced_error": 0.21706720071206054
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.4599609375,
+            "balanced_error": 0.40613157585030013
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.19921875,
+            "balanced_error": 0.2548632744894427
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.2685546875,
+            "balanced_error": 0.2670735819271384
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.361328125,
+            "balanced_error": 0.35538096108167366
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.193359375,
+            "balanced_error": 0.195
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.3349609375,
+            "balanced_error": 0.33187484647506754
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.060546875,
+            "balanced_error": 0.06160175428382915
+          }
+        ]
+      }
+    },
+    "after": {
+      "train": {
+        "error": 0.219512939453125,
+        "balanced_error": 0.21849964694394136,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.23515472539726792,
+        "order_pair_both_correct": 0.577362698633956,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.1650390625,
+            "balanced_error": 0.19020506532454462
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.390380859375,
+            "balanced_error": 0.2930944539474244
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.16748046875,
+            "balanced_error": 0.24986910100849136
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.21044921875,
+            "balanced_error": 0.20487992610837438
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.350830078125,
+            "balanced_error": 0.32585449725188087
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.199462890625,
+            "balanced_error": 0.1989255719340574
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.198486328125,
+            "balanced_error": 0.20810169710719437
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.073974609375,
+            "balanced_error": 0.07706686286956355
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.212158203125,
+        "balanced_error": 0.2078151897499751,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.22938689217758984,
+        "order_pair_both_correct": 0.587737843551797,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.1484375,
+            "balanced_error": 0.17968402314196708
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.3876953125,
+            "balanced_error": 0.26613706798477893
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.140625,
+            "balanced_error": 0.21782623745240567
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.220703125,
+            "balanced_error": 0.2158183518016154
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.3505859375,
+            "balanced_error": 0.32516118086189344
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.1923828125,
+            "balanced_error": 0.19330128205128205
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.1962890625,
+            "balanced_error": 0.20325165806927045
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.060546875,
+            "balanced_error": 0.06134171663658768
+          }
+        ]
+      }
+    },
+    "previous": [
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ],
+      [
+        "false",
+        []
+      ]
+    ],
+    "corrections": [
+      [
+        "G",
+        [
+          [
+            "and",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "U",
+            [
+              [
+                "G",
+                [
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "q"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "X",
+        [
+          [
+            "and",
+            [
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "r"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "atom",
+            "p"
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "atom",
+            "p"
+          ],
+          [
+            "atom",
+            "q"
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "atom",
+                "e"
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "r"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "implies",
+            [
+              [
+                "X",
+                [
+                  [
+                    "X",
+                    [
+                      [
+                        "true",
+                        []
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "programs": [
+      [
+        "G",
+        [
+          [
+            "and",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "U",
+            [
+              [
+                "G",
+                [
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "q"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "X",
+        [
+          [
+            "and",
+            [
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "r"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "atom",
+            "p"
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "atom",
+            "p"
+          ],
+          [
+            "atom",
+            "q"
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "atom",
+                "e"
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "r"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "implies",
+            [
+              [
+                "X",
+                [
+                  [
+                    "X",
+                    [
+                      [
+                        "true",
+                        []
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "nonfalse_corrections": 8,
+    "nodes": 43,
+    "search": [
+      {
+        "index": 19902,
+        "train_error": 0.164775470787,
+        "validation_error": 0.179684023142,
+        "nodes": 6
+      },
+      {
+        "index": 39738,
+        "train_error": 0.299301242236,
+        "validation_error": 0.266137067985,
+        "nodes": 7
+      },
+      {
+        "index": 7022,
+        "train_error": 0.253231573157,
+        "validation_error": 0.217826237452,
+        "nodes": 5
+      },
+      {
+        "index": 8515,
+        "train_error": 0.223378931911,
+        "validation_error": 0.215818351802,
+        "nodes": 5
+      },
+      {
+        "index": 177,
+        "train_error": 0.324775728038,
+        "validation_error": 0.325161180862,
+        "nodes": 3
+      },
+      {
+        "index": 8462,
+        "train_error": 0.18158526379,
+        "validation_error": 0.193301282051,
+        "nodes": 5
+      },
+      {
+        "index": 29865,
+        "train_error": 0.179074019782,
+        "validation_error": 0.203251658069,
+        "nodes": 6
+      },
+      {
+        "index": 20610,
+        "train_error": 0.080430495273,
+        "validation_error": 0.061341716637,
+        "nodes": 6
+      }
+    ]
+  },
+  {
+    "stage": 4,
+    "alive": 0,
+    "before": {
+      "train": {
+        "error": 0.46484375,
+        "balanced_error": 0.5128437224153525,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.5034848062447728,
+        "order_pair_both_correct": 0.032339001951491496,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.208251953125,
+            "balanced_error": 0.5325742288844048
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.51708984375,
+            "balanced_error": 0.6137089705294153
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.667724609375,
+            "balanced_error": 0.4241625310173697
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.384521484375,
+            "balanced_error": 0.42429956896551724
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.1455078125,
+            "balanced_error": 0.4269340974212034
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.59912109375,
+            "balanced_error": 0.501311728107768
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.649658203125,
+            "balanced_error": 0.6786833855799372
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.546875,
+            "balanced_error": 0.5010752688172043
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.4737548828125,
+        "balanced_error": 0.5139322951350949,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.49682875264270615,
+        "order_pair_both_correct": 0.042283298097251586,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.2265625,
+            "balanced_error": 0.5373831775700935
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.4873046875,
+            "balanced_error": 0.6034639676748657
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.689453125,
+            "balanced_error": 0.43580246913580245
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.3974609375,
+            "balanced_error": 0.42573221757322177
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.1474609375,
+            "balanced_error": 0.41483516483516486
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.6162109375,
+            "balanced_error": 0.509198717948718
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.66015625,
+            "balanced_error": 0.6847826086956521
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.5654296875,
+            "balanced_error": 0.5002600376472415
+          }
+        ]
+      }
+    },
+    "after": {
+      "train": {
+        "error": 0.073822021484375,
+        "balanced_error": 0.07409745661748283,
+        "order_changed_labels": 3587,
+        "order_pair_error": 0.06899916364650126,
+        "order_pair_both_correct": 0.8882074156676889,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.153076171875,
+            "error": 0.05517578125,
+            "balanced_error": 0.03257422888440473
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.16845703125,
+            "error": 0.22802734375,
+            "balanced_error": 0.23303207468491238
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.787109375,
+            "error": 0.085693359375,
+            "balanced_error": 0.05443548387096774
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.453125,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.17041015625,
+            "error": 0.0205078125,
+            "balanced_error": 0.06017191977077364
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.599365234375,
+            "error": 0.007568359375,
+            "balanced_error": 0.007829039716729281
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.454833984375,
+            "error": 0.192626953125,
+            "balanced_error": 0.20366163719487057
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5458984375,
+            "error": 0.0009765625,
+            "balanced_error": 0.001075268817204301
+          }
+        ]
+      },
+      "validation": {
+        "error": 0.0711669921875,
+        "balanced_error": 0.07074829835425295,
+        "order_changed_labels": 946,
+        "order_pair_error": 0.06659619450317125,
+        "order_pair_both_correct": 0.8911205073995772,
+        "per_task": [
+          {
+            "task": "p_at_start",
+            "positive_rate": 0.1640625,
+            "error": 0.0625,
+            "balanced_error": 0.037383177570093455
+          },
+          {
+            "task": "next_p",
+            "positive_rate": 0.1416015625,
+            "error": 0.2236328125,
+            "balanced_error": 0.22816288101682947
+          },
+          {
+            "task": "eventually_p",
+            "positive_rate": 0.791015625,
+            "error": 0.078125,
+            "balanced_error": 0.04938271604938271
+          },
+          {
+            "task": "always_not_r",
+            "positive_rate": 0.466796875,
+            "error": 0.0,
+            "balanced_error": 0.0
+          },
+          {
+            "task": "p_until_q",
+            "positive_rate": 0.177734375,
+            "error": 0.01953125,
+            "balanced_error": 0.054945054945054944
+          },
+          {
+            "task": "not_r_until_q",
+            "positive_rate": 0.609375,
+            "error": 0.0087890625,
+            "balanced_error": 0.010801282051282052
+          },
+          {
+            "task": "p_strictly_before_q",
+            "positive_rate": 0.4609375,
+            "error": 0.1748046875,
+            "balanced_error": 0.1833241218373864
+          },
+          {
+            "task": "every_p_has_q_now_or_later",
+            "positive_rate": 0.5654296875,
+            "error": 0.001953125,
+            "balanced_error": 0.001987153363994489
+          }
+        ]
+      }
+    },
+    "previous": [
+      [
+        "G",
+        [
+          [
+            "and",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "U",
+            [
+              [
+                "G",
+                [
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "q"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "X",
+        [
+          [
+            "and",
+            [
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "r"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "atom",
+            "p"
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "atom",
+            "p"
+          ],
+          [
+            "atom",
+            "q"
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "atom",
+                "e"
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "r"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "implies",
+            [
+              [
+                "X",
+                [
+                  [
+                    "X",
+                    [
+                      [
+                        "true",
+                        []
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "corrections": [
+      [
+        "atom",
+        "p"
+      ],
+      [
+        "X",
+        [
+          [
+            "implies",
+            [
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "X",
+        [
+          [
+            "and",
+            [
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "G",
+            [
+              [
+                "not",
+                [
+                  [
+                    "atom",
+                    "r"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "and",
+        [
+          [
+            "atom",
+            "q"
+          ],
+          [
+            "not",
+            [
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "U",
+        [
+          [
+            "not",
+            [
+              [
+                "atom",
+                "r"
+              ]
+            ]
+          ],
+          [
+            "atom",
+            "q"
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "implies",
+            [
+              [
+                "atom",
+                "p"
+              ],
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "G",
+        [
+          [
+            "implies",
+            [
+              [
+                "atom",
+                "p"
+              ],
+              [
+                "F",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "programs": [
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "G",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "p"
+                          ]
+                        ]
+                      ],
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "q"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "atom",
+                "p"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "G",
+                [
+                  [
+                    "U",
+                    [
+                      [
+                        "G",
+                        [
+                          [
+                            "not",
+                            [
+                              [
+                                "atom",
+                                "q"
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "p"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "X",
+                [
+                  [
+                    "implies",
+                    [
+                      [
+                        "F",
+                        [
+                          [
+                            "atom",
+                            "p"
+                          ]
+                        ]
+                      ],
+                      [
+                        "atom",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "X",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "F",
+                        [
+                          [
+                            "atom",
+                            "q"
+                          ]
+                        ]
+                      ],
+                      [
+                        "atom",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "X",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "F",
+                        [
+                          [
+                            "atom",
+                            "p"
+                          ]
+                        ]
+                      ],
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "p"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "and",
+                [
+                  [
+                    "G",
+                    [
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "r"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "atom",
+                    "p"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "G",
+                    [
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "r"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "and",
+                [
+                  [
+                    "atom",
+                    "p"
+                  ],
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "atom",
+                    "q"
+                  ],
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "and",
+                [
+                  [
+                    "G",
+                    [
+                      [
+                        "atom",
+                        "e"
+                      ]
+                    ]
+                  ],
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "U",
+                [
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "r"
+                      ]
+                    ]
+                  ],
+                  [
+                    "atom",
+                    "q"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "and",
+                [
+                  [
+                    "G",
+                    [
+                      [
+                        "not",
+                        [
+                          [
+                            "atom",
+                            "p"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "not",
+                    [
+                      [
+                        "atom",
+                        "r"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "G",
+                [
+                  [
+                    "implies",
+                    [
+                      [
+                        "atom",
+                        "p"
+                      ],
+                      [
+                        "F",
+                        [
+                          [
+                            "atom",
+                            "q"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "not",
+        [
+          [
+            "iff",
+            [
+              [
+                "G",
+                [
+                  [
+                    "implies",
+                    [
+                      [
+                        "X",
+                        [
+                          [
+                            "X",
+                            [
+                              [
+                                "true",
+                                []
+                              ]
+                            ]
+                          ]
+                        ]
+                      ],
+                      [
+                        "atom",
+                        "p"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "G",
+                [
+                  [
+                    "implies",
+                    [
+                      [
+                        "atom",
+                        "p"
+                      ],
+                      [
+                        "F",
+                        [
+                          [
+                            "atom",
+                            "q"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "nonfalse_corrections": 8,
+    "nodes": 95,
+    "search": [
+      {
+        "index": 2,
+        "train_error": 0.035550458716,
+        "validation_error": 0.03738317757,
+        "nodes": 1
+      },
+      {
+        "index": 7379,
+        "train_error": 0.235041407867,
+        "validation_error": 0.228162881017,
+        "nodes": 5
+      },
+      {
+        "index": 25584,
+        "train_error": 0.058787128713,
+        "validation_error": 0.049382716049,
+        "nodes": 6
+      },
+      {
+        "index": 29873,
+        "train_error": 0.0,
+        "validation_error": -0.0,
+        "nodes": 6
+      },
+      {
+        "index": 1552,
+        "train_error": 0.049079754601,
+        "validation_error": 0.054945054945,
+        "nodes": 4
+      },
+      {
+        "index": 1063,
+        "train_error": 0.003588516746,
+        "validation_error": 0.010801282051,
+        "nodes": 4
+      },
+      {
+        "index": 4782,
+        "train_error": 0.17871526224,
+        "validation_error": 0.183324121837,
+        "nodes": 5
+      },
+      {
+        "index": 4782,
+        "train_error": 0.003211991435,
+        "validation_error": 0.001987153364,
+        "nodes": 5
+      }
+    ]
+  }
+]

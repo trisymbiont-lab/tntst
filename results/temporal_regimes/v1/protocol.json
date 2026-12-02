@@ -1,0 +1,93 @@
+{
+  "status": "Exploratory fixed-vocabulary temporal transfer and readout co-learning",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "sample_seed": 20501004,
+  "probabilities": [
+    0.15,
+    0.15,
+    0.08,
+    0.5,
+    0.5
+  ],
+  "splits": {
+    "train": [
+      4096,
+      4,
+      16
+    ],
+    "validation": [
+      1024,
+      4,
+      16
+    ],
+    "test": [
+      2048,
+      4,
+      16
+    ],
+    "longer": [
+      2048,
+      24,
+      32
+    ]
+  },
+  "model": {
+    "width": 64,
+    "heads": 4,
+    "layers": 2,
+    "ff": 128
+  },
+  "grammar": "Literals: five atoms, their negations, true/false. H: up to two X/F/G wrappers around a literal. At most one binary and/or/implies/U with one literal operand and one H operand, optionally wrapped once by X/F/G. Also H alone. At most seven AST nodes. Generic catalog, no task AST injection.",
+  "search": {
+    "max_nodes": 7,
+    "train_rows": 1024,
+    "shortlist_per_task": 64,
+    "selection": "Training weighted error shortlists 64 candidates per task; validation weighted error selects, then node count, train error, deterministic syntax order. Weights balance original target classes; correction fitting retains oracle-class weights."
+  },
+  "tntst": "Only frozen teacher hard predictions on fresh train/validation supervise fitting and selection. Oracle labels are not supplied to TNTST fitting. Exact supplied Boolean channels are terminals.",
+  "direct_oracle": "Same catalog/budgets using oracle train/validation labels. Also the explicit fresh-final-refit comparison; no co-learning history is involved.",
+  "tcolearn": {
+    "alive_counts": [
+      64,
+      32,
+      8,
+      2,
+      0
+    ],
+    "updates_per_active_round": 300,
+    "batch": 128,
+    "lr": 0.01,
+    "mechanism": "Frozen teacher encoder, trainable linear readout initialized from teacher. Random pooled-feature channels permanently gated in a paired permutation. Fresh Adam with zero weight decay each round. Neural target y XOR retained logic. Fit correction to y XOR neural XOR retained logic, then append exact Boolean XOR. Final zero-neural handoff appends another correction; never replace the accumulated program with a fresh fit.",
+    "control": "masked_no_logic: identical initialization, masks, minibatch schedule and readout update budget; always train on y, no corrections. Final forced-off predictor is false."
+  },
+  "data": "All new canonical forward/reverse trace pairs disjoint from every parent-teacher split and each other. Generate twice requested candidates per split, reject parent keys, keep earliest valid pairs. Teacher train/validation inputs are fresh; neither old nor new held-out scores select programs.",
+  "boundaries": "Run stage loads parent data only to exclude semantic duplicates, then fits with fresh train/validation only. New held-out model outputs and formula evaluation occur after all selected programs/states are sealed.",
+  "semantics": "Exact classical Boolean LTLf. XOR is encoded as not(iff(a,b)); only false identity and identical-operand cancellation simplify it. Completed traces and bidirectional frozen teacher encoder; no online-control claim.",
+  "scope": "Restricted one-binary-operator catalog includes the benchmark target structures. This is small-grammar formula identification, not unrestricted LTLf discovery, learned atom invention, or attention-head retirement. TNTST uses teacher supervision; TCOlearn and oracle baseline use ground truth. Equal per-fit catalog budget is not equal total compute.",
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "numpy": "2.2.6"
+  },
+  "source_sha256": {
+    "experiments/temporal_regimes.py": "d3013136c9226e61a12f93da0f20ddd293f8761e5fc4f35870357aae8a841280",
+    "experiments/run_temporal_regimes.py": "39214e46a37ab7d99d58b00e3f5049b06e96899135a0a5671da7d90720f0fa2f",
+    "experiments/TEMPORAL_REGIMES.md": "404a9791eb58cd3b099881fe632e0d234eb498c8a0037d729ecc18a0908e2948",
+    "experiments/ltlf_teacher.py": "ed4d7165561dad90ea72be791ca2ff4f620950250b21170e6061747d50e7c223",
+    "experiments/run_ltlf_teacher.py": "b117df40ed07dc68883052c85726a3ecd2dadcd7b659447d65d7ee8f13b89878",
+    "src/persistent_symbolic/ltlf.py": "66c264bfb3bad2b35995c01dc061b0a2970d80b1ca666de8f13c0a6088ebcc5d",
+    "tests/test_temporal_regimes.py": "b6568c187a76f3f6173c3bc868bf7b80bc426dc110f737abb5124188a0327ab3",
+    "tests/test_ltlf.py": "21edce0769405ad9497c0b1b7af7cb71c4ca71554cb62d27d7d58ca3f754a4bc",
+    "research/ntst_colearn/LTLF_SPECIFICATION_V1.md": "580c8a98cb03a09727d0529d14ced7c0918126ccb4db8776774316542d3a3a68"
+  },
+  "assets_sha256": {
+    "inputs/parent_dataset.npz": "d8e8dd01c6853c510e5bfdfbe928c894b6c01956ac5a7df45158ac959b1ff110",
+    "inputs/teacher_1.pt": "09ee38d499d24671398bb1a3b652addfc3185d83b6e00fe8f305b825d3b51b78",
+    "inputs/teacher_2.pt": "8505781f29e149b790835269846917cb258101b1abbc348f4a9543dc6fcdd50c",
+    "inputs/teacher_3.pt": "62187e7dbd5992591eda62450d85371cf0f372cb26b3bf27a64352ee5c1ee9a8",
+    "inputs/teacher_protocol.json": "9b8ca231b4bdadf00c361e604560baef06a78458e2783c4d57295b79cb4a4e95"
+  }
+}

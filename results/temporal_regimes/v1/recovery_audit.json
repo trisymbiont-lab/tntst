@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "scope": "Post-selection target-formula recovery audit, not training supervision.",
+  "rewrites": [
+    "Commutativity of and/or",
+    "F(X(phi)) equals X(F(phi)) on nonempty completed finite traces"
+  ],
+  "proof": "At position i, both F(X(phi)) and X(F(phi)) mean: there exists k with i < k < n such that phi holds at k. Both are false at the final position.",
+  "note": "This small explicit rewrite check is not a general LTLf equivalence solver or machine-checked proof.",
+  "records": [
+    {
+      "seed": 1,
+      "task": "p_at_start",
+      "learned": "p",
+      "target": "p",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "next_p",
+      "learned": "X(p)",
+      "target": "X(p)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "eventually_p",
+      "learned": "F(p)",
+      "target": "F(p)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "always_not_r",
+      "learned": "G(not(r))",
+      "target": "G(not(r))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "p_until_q",
+      "learned": "(p U q)",
+      "target": "(p U q)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "not_r_until_q",
+      "learned": "(not(r) U q)",
+      "target": "(not(r) U q)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "p_strictly_before_q",
+      "learned": "F((F(X(q)) and p))",
+      "target": "F((p and X(F(q))))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 1,
+      "task": "every_p_has_q_now_or_later",
+      "learned": "G((p implies F(q)))",
+      "target": "G((p implies F(q)))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "p_at_start",
+      "learned": "p",
+      "target": "p",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "next_p",
+      "learned": "X(p)",
+      "target": "X(p)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "eventually_p",
+      "learned": "F(p)",
+      "target": "F(p)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "always_not_r",
+      "learned": "G(not(r))",
+      "target": "G(not(r))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "p_until_q",
+      "learned": "(p U q)",
+      "target": "(p U q)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "not_r_until_q",
+      "learned": "(not(r) U q)",
+      "target": "(not(r) U q)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "p_strictly_before_q",
+      "learned": "F((F(X(q)) and p))",
+      "target": "F((p and X(F(q))))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 2,
+      "task": "every_p_has_q_now_or_later",
+      "learned": "G((p implies F(q)))",
+      "target": "G((p implies F(q)))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "p_at_start",
+      "learned": "p",
+      "target": "p",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "next_p",
+      "learned": "X(p)",
+      "target": "X(p)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "eventually_p",
+      "learned": "F(p)",
+      "target": "F(p)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "always_not_r",
+      "learned": "G(not(r))",
+      "target": "G(not(r))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "p_until_q",
+      "learned": "(p U q)",
+      "target": "(p U q)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "not_r_until_q",
+      "learned": "(not(r) U q)",
+      "target": "(not(r) U q)",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "p_strictly_before_q",
+      "learned": "F((F(X(q)) and p))",
+      "target": "F((p and X(F(q))))",
+      "equal_after_valid_rewrites": true
+    },
+    {
+      "seed": 3,
+      "task": "every_p_has_q_now_or_later",
+      "learned": "G((p implies F(q)))",
+      "target": "G((p implies F(q)))",
+      "equal_after_valid_rewrites": true
+    }
+  ]
+}
